@@ -1,9 +1,4 @@
 {
-    "python-envs.pythonProjects": [
-        {
-            "path": "projeto_kashe",
-            "envManager": "ms-python.python:venv",
-            "packageManager": "ms-python.python:pip"
-        }
-    ]
+    "editor.inlineSuggest.edits.allowCodeShifting": "never",
+    "editor.inlineSuggest.edits.renderSideBySide": "never"
 }
